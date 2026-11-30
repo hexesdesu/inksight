@@ -1,0 +1,13 @@
+
+InkSight 0.1.0-esp8266-wft-bwr
+MAC=<device-mac> IP=(IP unset) Flash=4194304 (configured 4194304)
+Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+Server=https://web.inksight.site interval=60 min
+[MEM] status heap=42176 maxblock=41792 fragmentation=1%
+Commands: t=test BLACK|WHITE|RED, r=refresh, n=next mode, c=show cached image, p=WiFi setup, i=info
+No MCU sleep, no audio, no OTA, no battery ADC in this build.
+[EPD] power-on ready (0 ms)
+[EPD] full refresh ready (0 ms)
+[EPD] power-off ready (0 ms)
+[EPD] Offline test OK; expected BLACK | WHITE | RED
+[MEM] after offline test heap=42176 maxblock=41792 fragmentation=1%

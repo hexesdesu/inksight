@@ -1,0 +1,19 @@
+[HTTP] Begin https://web.inksight.site time=1793692534 cpu=160MHz can_yield=1 stack=1408
+[MEM] before transport heap=42976 maxblock=34208 fragmentation=19%
+[MEM] TLS allocated heap=33608 maxblock=28000 fragmentation=16%
+[MEM] before GET heap=33168 maxblock=28000 fragmentation=15%
+[MEM] download complete, TLS still live heap=12096 maxblock=11280 fragmentation=7%
+[IMAGE] Downloaded 15662 bytes (image/bmp)
+[MEM] TLS released heap=42808 maxblock=34208 fragmentation=19%
+[MEM] before display, no TLS heap=42808 maxblock=34208 fragmentation=19%
+[EPD] Reset low BUSY=0
+[EPD] Reset released BUSY=1
+[EPD] power-on: elapsed=80 ms BUSY=1 assertion=YES
+[EPD] full refresh: elapsed=13015 ms BUSY=1 assertion=YES
+[EPD] power-off: elapsed=500 ms BUSY=1 assertion=NO
+[EPD] File full refresh OK
+[MEM] cycle complete heap=43136 maxblock=34208 fragmentation=20%
+[HTTP] Begin https://web.inksight.site time=1793692556 cpu=160MHz can_yield=1 stack=1376
+[MEM] before transport heap=42968 maxblock=34208 fragmentation=19%
+[MEM] TLS allocated heap=33600 maxblock=28000 fragmentation=16%
+[HTTP] Response=200

@@ -1,0 +1,11 @@
+.pio/
+__pycache__/
+*.pyc
+*.exe
+*.elf
+tests/image_codec_test
+
+# The repository's Python ignore rules exclude lib/ and *.log globally.
+!lib/
+!lib/**
+!hardware-test/*.log

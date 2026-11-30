@@ -6,6 +6,8 @@ English | [中文](README_ZH.md)
 
 Official website: [https://www.inksight.site](https://www.inksight.site)
 
+This fork also preserves a hardware-tested **ESP8266 / 4MB / 4.2-inch UC three-color port**. See the [research and reuse notes (Chinese)](docs/esp8266-port.md) and [standalone firmware project](firmware/esp8266/). It uses continuous USB power, LittleFS image staging, and row-based full refresh; supported features and limitations are documented there.
+
 ![InkSight](images/intro_eng.jpg)
 
 ## Why It Stands Out

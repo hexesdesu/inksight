@@ -1,0 +1,8 @@
+[DIAG] Backend paused=0
+[WIFI] Connecting to <configured network>
+[WIFI] IP=<lan-ip> MAC=<device-mac>
+[HTTP] Begin https://web.inksight.site time=1793692372 cpu=160MHz can_yield=1 stack=2864
+[MEM] before transport heap=43880 maxblock=43232 fragmentation=2%
+[MEM] TLS allocated heap=34512 maxblock=32264 fragmentation=7%
+[HTTP] Response=-1
+[HTTP] status=-1 connection failed

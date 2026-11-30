@@ -1,0 +1,331 @@
+    0.0s
+    0.0s InkSight 0.1.5-esp8266-wft-bwr
+    0.0s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+    0.0s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+    0.0s Server=https://web.inksight.site interval=10 min
+    0.0s [MEM] status heap=10272 maxblock=9440 fragmentation=9%
+    0.0s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+    0.0s [APP] uptime=91796 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+    0.0s [APP] phase=loop age=24 ms refresh_in=573 s connect_in=-26 s
+    0.0s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+    0.0s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+    0.0s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+    0.0s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+    0.0s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+    0.2s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+    2.6s [STATE] runtime=active online=1 request=419 ms WiFi=3 sleep=0
+    5.0s [STATE] runtime=active online=1 request=404 ms WiFi=3 sleep=0
+    7.1s [STATE] runtime=active online=1 request=173 ms WiFi=3 sleep=0
+    9.3s [STATE] runtime=active online=1 request=126 ms WiFi=3 sleep=0
+   11.4s [STATE] runtime=active online=1 request=101 ms WiFi=3 sleep=0
+   13.5s [STATE] runtime=active online=1 request=141 ms WiFi=3 sleep=0
+   15.7s [STATE] runtime=active online=1 request=108 ms WiFi=3 sleep=0
+   17.8s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   19.9s [STATE] runtime=active online=1 request=159 ms WiFi=3 sleep=0
+   22.0s [STATE] runtime=active online=1 request=79 ms WiFi=3 sleep=0
+   24.1s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   26.2s [STATE] runtime=active online=1 request=81 ms WiFi=3 sleep=0
+   28.3s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   30.3s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   32.4s [STATE] runtime=active online=1 request=148 ms WiFi=3 sleep=0
+   34.5s [STATE] runtime=active online=1 request=136 ms WiFi=3 sleep=0
+   36.8s [STATE] runtime=active online=1 request=144 ms WiFi=3 sleep=0
+   38.9s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+   40.9s [STATE] runtime=active online=1 request=86 ms WiFi=3 sleep=0
+   43.1s [STATE] runtime=active online=1 request=195 ms WiFi=3 sleep=0
+   45.2s [STATE] runtime=active online=1 request=86 ms WiFi=3 sleep=0
+   47.3s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   49.4s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+   51.4s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+   53.5s [STATE] runtime=active online=1 request=102 ms WiFi=3 sleep=0
+   55.7s [STATE] runtime=active online=1 request=141 ms WiFi=3 sleep=0
+   57.7s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   61.1s [STATE] runtime=active online=1 request=1350 ms WiFi=3 sleep=0
+   63.2s [STATE] runtime=active online=1 request=154 ms WiFi=3 sleep=0
+   65.4s [STATE] runtime=active online=1 request=165 ms WiFi=3 sleep=0
+   67.5s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+   69.6s [STATE] runtime=active online=1 request=109 ms WiFi=3 sleep=0
+   71.8s [STATE] runtime=active online=1 request=204 ms WiFi=3 sleep=0
+   73.9s [STATE] runtime=active online=1 request=81 ms WiFi=3 sleep=0
+   76.8s [STATE] runtime=active online=1 request=835 ms WiFi=3 sleep=0
+   78.9s [STATE] runtime=active online=1 request=152 ms WiFi=3 sleep=0
+   81.1s [STATE] runtime=active online=1 request=274 ms WiFi=3 sleep=0
+   83.3s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+   85.4s [STATE] runtime=active online=1 request=110 ms WiFi=3 sleep=0
+   87.5s [STATE] runtime=active online=1 request=175 ms WiFi=3 sleep=0
+   89.8s [STATE] runtime=active online=1 request=225 ms WiFi=3 sleep=0
+   91.8s [STATE] runtime=active online=1 request=92 ms WiFi=3 sleep=0
+   94.1s [STATE] runtime=active online=1 request=208 ms WiFi=3 sleep=0
+   96.2s [STATE] runtime=active online=1 request=117 ms WiFi=3 sleep=0
+   98.3s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  100.4s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  103.2s [STATE] runtime=active online=1 request=863 ms WiFi=3 sleep=0
+  105.3s [STATE] runtime=active online=1 request=143 ms WiFi=3 sleep=0
+  107.5s [STATE] runtime=active online=1 request=123 ms WiFi=3 sleep=0
+  109.6s [STATE] runtime=active online=1 request=105 ms WiFi=3 sleep=0
+  111.7s [STATE] runtime=active online=1 request=94 ms WiFi=3 sleep=0
+  113.8s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  116.2s [STATE] runtime=active online=1 request=447 ms WiFi=3 sleep=0
+  118.4s [STATE] runtime=active online=1 request=191 ms WiFi=3 sleep=0
+  120.5s [STATE] runtime=active online=1 request=109 ms WiFi=3 sleep=0
+  122.6s [STATE] runtime=active online=1 request=112 ms WiFi=3 sleep=0
+  124.8s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  126.8s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  128.9s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  130.9s [STATE] runtime=active online=1 request=91 ms WiFi=3 sleep=0
+  133.0s [STATE] runtime=active online=1 request=82 ms WiFi=3 sleep=0
+  135.2s [STATE] runtime=active online=1 request=106 ms WiFi=3 sleep=0
+  137.3s [STATE] runtime=active online=1 request=120 ms WiFi=3 sleep=0
+  139.4s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  141.5s [STATE] runtime=active online=1 request=100 ms WiFi=3 sleep=0
+  143.6s [STATE] runtime=active online=1 request=91 ms WiFi=3 sleep=0
+  145.7s [STATE] runtime=active online=1 request=80 ms WiFi=3 sleep=0
+  147.7s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  149.8s [STATE] runtime=active online=1 request=108 ms WiFi=3 sleep=0
+  151.9s [STATE] runtime=active online=1 request=91 ms WiFi=3 sleep=0
+  154.2s [STATE] runtime=active online=1 request=368 ms WiFi=3 sleep=0
+  156.3s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  158.5s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  160.5s [STATE] runtime=active online=1 request=82 ms WiFi=3 sleep=0
+  162.6s [STATE] runtime=active online=1 request=83 ms WiFi=3 sleep=0
+  164.7s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  167.1s [STATE] runtime=active online=1 request=376 ms WiFi=3 sleep=0
+  169.3s [STATE] runtime=active online=1 request=240 ms WiFi=3 sleep=0
+  171.4s [STATE] runtime=active online=1 request=116 ms WiFi=3 sleep=0
+  173.5s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  175.6s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  177.7s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  179.8s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  182.1s [STATE] runtime=active online=1 request=381 ms WiFi=3 sleep=0
+  184.1s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  186.3s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  188.3s [STATE] runtime=active online=1 request=95 ms WiFi=3 sleep=0
+  190.5s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  192.6s [STATE] runtime=active online=1 request=81 ms WiFi=3 sleep=0
+  194.6s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  197.3s [STATE] runtime=active online=1 request=712 ms WiFi=3 sleep=0
+  207.8s [STATE] runtime=active online=1 request=8588 ms WiFi=3 sleep=0
+  210.2s [STATE] runtime=active online=1 request=332 ms WiFi=3 sleep=0
+  212.4s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  214.4s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  216.4s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  218.6s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  220.7s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  222.8s [STATE] runtime=active online=1 request=80 ms WiFi=3 sleep=0
+  224.9s [STATE] runtime=active online=1 request=157 ms WiFi=3 sleep=0
+  227.0s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  229.1s [STATE] runtime=active online=1 request=96 ms WiFi=3 sleep=0
+  231.5s [STATE] runtime=active online=1 request=463 ms WiFi=3 sleep=0
+  233.6s [STATE] runtime=active online=1 request=165 ms WiFi=3 sleep=0
+  235.9s [STATE] runtime=active online=1 request=175 ms WiFi=3 sleep=0
+  238.0s [STATE] runtime=active online=1 request=132 ms WiFi=3 sleep=0
+  240.1s [STATE] runtime=active online=1 request=88 ms WiFi=3 sleep=0
+  242.2s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  244.2s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  246.3s [STATE] runtime=active online=1 request=100 ms WiFi=3 sleep=0
+  248.4s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  250.5s [STATE] runtime=active online=1 request=80 ms WiFi=3 sleep=0
+  252.6s [STATE] runtime=active online=1 request=97 ms WiFi=3 sleep=0
+  254.7s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+  256.8s [STATE] runtime=active online=1 request=85 ms WiFi=3 sleep=0
+  258.9s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  261.0s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  263.0s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  266.3s [STATE] runtime=active online=1 request=1224 ms WiFi=3 sleep=0
+  268.3s [STATE] runtime=active online=1 request=129 ms WiFi=3 sleep=0
+  270.5s [STATE] runtime=active online=1 request=130 ms WiFi=3 sleep=0
+  272.6s [STATE] runtime=active online=1 request=88 ms WiFi=3 sleep=0
+  274.7s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  276.8s [STATE] runtime=active online=1 request=78 ms WiFi=3 sleep=0
+  278.9s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  280.9s [STATE] runtime=active online=1 request=107 ms WiFi=3 sleep=0
+  283.0s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  285.1s [STATE] runtime=active online=1 request=94 ms WiFi=3 sleep=0
+  287.2s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  289.4s [STATE] runtime=active online=1 request=241 ms WiFi=3 sleep=0
+  291.5s [STATE] runtime=active online=1 request=157 ms WiFi=3 sleep=0
+  293.7s [STATE] runtime=active online=1 request=78 ms WiFi=3 sleep=0
+  295.8s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  298.0s [STATE] runtime=active online=1 request=198 ms WiFi=3 sleep=0
+  300.0s [STATE] runtime=active online=1 request=86 ms WiFi=3 sleep=0
+  302.1s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  304.2s [STATE] runtime=active online=1 request=87 ms WiFi=3 sleep=0
+  306.3s [STATE] runtime=active online=1 request=127 ms WiFi=3 sleep=0
+  308.5s [STATE] runtime=active online=1 request=132 ms WiFi=3 sleep=0
+  310.6s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  312.7s [STATE] runtime=active online=1 request=85 ms WiFi=3 sleep=0
+  314.8s [STATE] runtime=active online=1 request=157 ms WiFi=3 sleep=0
+  316.9s [STATE] runtime=active online=1 request=90 ms WiFi=3 sleep=0
+  319.0s [STATE] runtime=active online=1 request=134 ms WiFi=3 sleep=0
+  321.1s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  323.2s [STATE] runtime=active online=1 request=128 ms WiFi=3 sleep=0
+  325.7s [STATE] runtime=active online=1 request=394 ms WiFi=3 sleep=0
+  327.7s [STATE] runtime=active online=1 request=85 ms WiFi=3 sleep=0
+  330.0s [STATE] runtime=active online=1 request=208 ms WiFi=3 sleep=0
+  332.1s [STATE] runtime=active online=1 request=104 ms WiFi=3 sleep=0
+  334.2s [STATE] runtime=active online=1 request=79 ms WiFi=3 sleep=0
+  336.2s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  338.4s [STATE] runtime=active online=1 request=183 ms WiFi=3 sleep=0
+  340.6s [STATE] runtime=active online=1 request=133 ms WiFi=3 sleep=0
+  342.6s [STATE] runtime=active online=1 request=89 ms WiFi=3 sleep=0
+  344.7s [STATE] runtime=active online=1 request=177 ms WiFi=3 sleep=0
+  346.9s [STATE] runtime=active online=1 request=136 ms WiFi=3 sleep=0
+  349.0s [STATE] runtime=active online=1 request=133 ms WiFi=3 sleep=0
+  351.2s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  353.5s [STATE] runtime=active online=1 request=377 ms WiFi=3 sleep=0
+  355.6s [STATE] runtime=active online=1 request=130 ms WiFi=3 sleep=0
+  357.7s [STATE] runtime=active online=1 request=91 ms WiFi=3 sleep=0
+  359.8s [STATE] runtime=active online=1 request=78 ms WiFi=3 sleep=0
+  362.3s [STATE] runtime=active online=1 request=476 ms WiFi=3 sleep=0
+  364.4s [STATE] runtime=active online=1 request=128 ms WiFi=3 sleep=0
+  366.5s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+  368.5s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  370.7s [STATE] runtime=active online=1 request=79 ms WiFi=3 sleep=0
+  372.8s [STATE] runtime=active online=1 request=93 ms WiFi=3 sleep=0
+  374.9s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  376.9s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  379.0s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  381.1s [STATE] runtime=active online=1 request=96 ms WiFi=3 sleep=0
+  383.2s [STATE] runtime=active online=1 request=88 ms WiFi=3 sleep=0
+  385.3s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  387.7s [STATE] runtime=active online=1 request=417 ms WiFi=3 sleep=0
+  389.8s [STATE] runtime=active online=1 request=116 ms WiFi=3 sleep=0
+  391.9s [STATE] runtime=active online=1 request=139 ms WiFi=3 sleep=0
+  394.1s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  396.1s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+  398.2s [STATE] runtime=active online=1 request=82 ms WiFi=3 sleep=0
+  400.3s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  402.4s [STATE] runtime=active online=1 request=80 ms WiFi=3 sleep=0
+  404.5s [STATE] runtime=active online=1 request=100 ms WiFi=3 sleep=0
+  406.6s [STATE] runtime=active online=1 request=79 ms WiFi=3 sleep=0
+  408.7s [STATE] runtime=active online=1 request=74 ms WiFi=3 sleep=0
+  410.8s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  412.8s [STATE] runtime=active online=1 request=111 ms WiFi=3 sleep=0
+  414.9s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  417.0s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  419.1s [STATE] runtime=active online=1 request=157 ms WiFi=3 sleep=0
+  427.2s [STATE] runtime=active online=1 request=6051 ms WiFi=3 sleep=0
+  429.3s [STATE] runtime=active online=1 request=106 ms WiFi=3 sleep=0
+  431.4s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  433.4s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  435.5s [STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+  437.6s [STATE] runtime=active online=1 request=113 ms WiFi=3 sleep=0
+  439.8s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  441.8s [STATE] runtime=active online=1 request=101 ms WiFi=3 sleep=0
+  443.9s [STATE] runtime=active online=1 request=124 ms WiFi=3 sleep=0
+  446.0s [STATE] runtime=active online=1 request=78 ms WiFi=3 sleep=0
+  448.1s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  450.5s [STATE] runtime=active online=1 request=468 ms WiFi=3 sleep=0
+  452.6s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  454.7s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  456.8s [STATE] runtime=active online=1 request=139 ms WiFi=3 sleep=0
+  459.0s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  461.0s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  463.1s [STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+  465.3s [STATE] runtime=active online=1 request=229 ms WiFi=3 sleep=0
+  467.4s [STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+  469.7s [STATE] runtime=active online=1 request=334 ms WiFi=3 sleep=0
+  471.8s [STATE] runtime=active online=1 request=121 ms WiFi=3 sleep=0
+  473.9s [STATE] runtime=active online=1 request=118 ms WiFi=3 sleep=0
+  476.0s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  478.2s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  480.2s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  482.3s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  484.4s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  486.4s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  488.5s [STATE] runtime=active online=1 request=169 ms WiFi=3 sleep=0
+  491.0s [STATE] runtime=active online=1 request=406 ms WiFi=3 sleep=0
+  493.1s [STATE] runtime=active online=1 request=127 ms WiFi=3 sleep=0
+  495.2s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  497.3s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+  499.3s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  501.5s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  503.5s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  505.6s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  507.7s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  509.7s [STATE] runtime=active online=1 request=76 ms WiFi=3 sleep=0
+  512.0s [STATE] runtime=active online=1 request=317 ms WiFi=3 sleep=0
+  514.2s [STATE] runtime=active online=1 request=120 ms WiFi=3 sleep=0
+  516.3s [STATE] runtime=active online=1 request=142 ms WiFi=3 sleep=0
+  518.6s [STATE] runtime=active online=1 request=342 ms WiFi=3 sleep=0
+  520.8s [STATE] runtime=active online=1 request=128 ms WiFi=3 sleep=0
+  522.9s [STATE] runtime=active online=1 request=118 ms WiFi=3 sleep=0
+  525.0s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  527.1s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0
+  529.1s [STATE] runtime=active online=1 request=68 ms WiFi=3 sleep=0
+  531.2s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+  533.3s [STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+  535.4s [STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+  537.5s [STATE] runtime=active online=1 request=98 ms WiFi=3 sleep=0
+  537.5s [HTTP] Begin https://web.inksight.site time=1793767541 cpu=160MHz can_yield=1 stack=1248
+  537.5s [MEM] before transport heap=40792 maxblock=37240 fragmentation=9%
+  537.5s [MEM] TLS allocated heap=31424 maxblock=29632 fragmentation=6%
+  543.6s [HTTP] Response=200
+  545.6s [HTTP] Begin https://web.inksight.site time=1793767549 cpu=160MHz can_yield=1 stack=1248
+  545.6s [MEM] before transport heap=40904 maxblock=37240 fragmentation=9%
+  545.6s [MEM] TLS allocated heap=31536 maxblock=26952 fragmentation=15%
+  551.7s [STATE] runtime=active online=1 request=6031 ms WiFi=3 sleep=0
+  553.8s [STATE] runtime=active online=1 request=65 ms WiFi=3 sleep=0
+  555.8s [STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+  557.9s [STATE] runtime=active online=1 request=67 ms WiFi=3 sleep=0
+  560.3s [STATE] runtime=active online=1 request=457 ms WiFi=3 sleep=0
+  562.4s [STATE] runtime=active online=1 request=65 ms WiFi=3 sleep=0
+  564.5s [STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+  566.6s [STATE] runtime=active online=1 request=165 ms WiFi=3 sleep=0
+  568.7s [STATE] runtime=active online=1 request=68 ms WiFi=3 sleep=0
+  570.8s [STATE] runtime=active online=1 request=65 ms WiFi=3 sleep=0
+  573.0s [STATE] runtime=active online=1 request=216 ms WiFi=3 sleep=0
+  573.5s [HTTP] Begin https://web.inksight.site time=1793767577 cpu=160MHz can_yield=1 stack=1248
+  573.5s [MEM] before transport heap=40664 maxblock=37240 fragmentation=9%
+  573.5s [MEM] TLS allocated heap=31296 maxblock=29632 fragmentation=6%
+  573.5s [MEM] before GET heap=30856 maxblock=29632 fragmentation=4%
+  582.4s [MEM] download complete, TLS still live heap=9840 maxblock=9480 fragmentation=4%
+  582.4s [IMAGE] Downloaded 30000 bytes (application/octet-stream)
+  582.4s [MEM] TLS released heap=40648 maxblock=37240 fragmentation=9%
+  582.4s [MEM] before display, no TLS heap=40976 maxblock=37240 fragmentation=10%
+  582.7s [EPD] Reset low BUSY=0
+  582.9s [EPD] Reset released BUSY=1
+  582.9s [EPD] power-on: elapsed=70 ms BUSY=1 assertion=YES
+  596.2s [EPD] full refresh: elapsed=12980 ms BUSY=1 assertion=YES
+  596.8s [EPD] power-off: elapsed=501 ms BUSY=1 assertion=NO
+  596.8s [EPD] File full refresh OK
+  596.8s [MEM] cycle complete heap=40976 maxblock=37240 fragmentation=10%
+  596.8s [HTTP] Begin https://web.inksight.site time=1793767600 cpu=160MHz can_yield=1 stack=1248
+  596.8s [MEM] before transport heap=40712 maxblock=37240 fragmentation=9%
+  596.8s [MEM] TLS allocated heap=31344 maxblock=29632 fragmentation=6%
+  603.2s [STATE] runtime=active online=1 request=6429 ms WiFi=3 sleep=0
+  605.3s [STATE] runtime=active online=1 request=91 ms WiFi=3 sleep=0
+  607.5s [STATE] runtime=active online=1 request=88 ms WiFi=3 sleep=0
+  610.0s [STATE] runtime=active online=1 request=583 ms WiFi=3 sleep=0
+  612.4s [STATE] runtime=active online=1 request=282 ms WiFi=3 sleep=0
+  614.3s [STATE] runtime=active online=1 request=67 ms WiFi=3 sleep=0
+  616.8s [STATE] runtime=active online=1 request=447 ms WiFi=3 sleep=0
+  619.0s [STATE] runtime=active online=1 request=119 ms WiFi=3 sleep=0
+  621.1s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  623.1s [STATE] runtime=active online=1 request=68 ms WiFi=3 sleep=0
+  625.3s [STATE] runtime=active online=1 request=178 ms WiFi=3 sleep=0
+  627.6s [STATE] runtime=active online=1 request=365 ms WiFi=3 sleep=0
+  630.4s [STATE] runtime=active online=1 request=763 ms WiFi=3 sleep=0
+  632.6s [STATE] runtime=active online=1 request=189 ms WiFi=3 sleep=0
+  634.7s [STATE] runtime=active online=1 request=113 ms WiFi=3 sleep=0
+  636.8s [STATE] runtime=active online=1 request=83 ms WiFi=3 sleep=0
+  639.0s [STATE] runtime=active online=1 request=198 ms WiFi=3 sleep=0
+  640.0s
+  640.0s InkSight 0.1.5-esp8266-wft-bwr
+  640.0s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+  640.0s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+  640.0s Server=https://web.inksight.site interval=10 min
+  640.0s [MEM] status heap=9912 maxblock=9480 fragmentation=5%
+  640.0s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+  640.0s [APP] uptime=731872 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+  640.0s [APP] phase=loop age=24 ms refresh_in=556 s connect_in=-43 s
+  640.0s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+  640.0s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+  640.0s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+  640.0s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+  640.0s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+  641.1s [STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+  643.2s [STATE] runtime=active online=1 request=109 ms WiFi=3 sleep=0
+  645.3s [STATE] runtime=active online=1 request=94 ms WiFi=3 sleep=0
+  647.4s [STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+  649.5s [STATE] runtime=active online=1 request=84 ms WiFi=3 sleep=0

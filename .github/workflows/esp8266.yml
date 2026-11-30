@@ -1,0 +1,64 @@
+name: ESP8266 Port
+
+on:
+  push:
+    branches: [main, feature/esp8266-port]
+    paths:
+      - 'firmware/esp8266/**'
+      - '.github/workflows/esp8266.yml'
+  pull_request:
+    paths:
+      - 'firmware/esp8266/**'
+      - '.github/workflows/esp8266.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-test:
+    name: ESP8266 image and protocol tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware/esp8266
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build and test image decoder
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror -pedantic tests/image_codec_test.cpp -o tests/image_codec_test
+          ./tests/image_codec_test
+      - name: Test mock backend and checked-in release
+        run: |
+          python tests/test_mock_backend.py --decoder tests/image_codec_test
+          python tools/verify_release.py
+
+  firmware-build:
+    name: ESP8266 4MB WFT BWR build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: firmware/esp8266
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: ${{ runner.os }}-esp8266-${{ hashFiles('firmware/esp8266/platformio.ini') }}
+      - name: Install PlatformIO
+        run: python -m pip install platformio==6.1.18
+      - name: Build standalone ESP8266 firmware
+        run: pio run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: esp8266-wft-bwr-build
+          path: |
+            firmware/esp8266/.pio/build/epd_42_wft0cz15_bwr_esp8266_4mb/firmware.bin
+            firmware/esp8266/.pio/build/epd_42_wft0cz15_bwr_esp8266_4mb/firmware.elf

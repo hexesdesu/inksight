@@ -6,6 +6,8 @@
 
 官网主页：[https://www.inksight.site](https://www.inksight.site)
 
+本 fork 另存有已实测的 **ESP8266 / 4MB / 4.2 寸 UC 三色屏移植**：见 [研究与复用记录](docs/esp8266-port.md) 和 [独立固件工程](firmware/esp8266/)。该版本使用 USB 常驻供电、LittleFS 暂存和分行全刷，具体支持范围与限制见文档。
+
 ![InkSight](images/intro.jpg)
 
 ## 它为什么特别

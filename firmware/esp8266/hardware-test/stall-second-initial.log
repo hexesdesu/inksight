@@ -1,0 +1,13 @@
+
+InkSight 0.1.4-esp8266-wft-bwr
+MAC=<device-mac> IP=(IP unset) Flash=4194304 (configured 4194304)
+Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+Server=https://web.inksight.site interval=10 min
+[MEM] status heap=40120 maxblock=38912 fragmentation=4%
+[WIFI] status=0 sleep=0 state poll interval=2000 ms
+[POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+
+Bench: f <image URL> followed by newline (pauses backend; d resumes)
+
+No MCU sleep, no audio, no OTA, no battery ADC in this build.

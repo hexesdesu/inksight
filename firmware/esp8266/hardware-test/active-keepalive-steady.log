@@ -1,0 +1,7 @@
+[MEM] download complete, TLS still live heap=11288 maxblock=10848 fragmentation=4%
+[IMAGE] Downloaded 30000 bytes (application/octet-stream)
+[MEM] TLS released heap=42096 maxblock=31632 fragmentation=23%
+[MEM] before display, no TLS heap=42096 maxblock=31632 fragmentation=23%
+[EPD] Reset low BUSY=0
+[EPD] Reset released BUSY=1
+[EPD] power-on: elapsed=70 ms BUSY=1 assertion=YES

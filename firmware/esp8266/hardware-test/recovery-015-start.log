@@ -1,0 +1,63 @@
+    3.3s [HTTP] Response=200
+    3.3s [HTTP] Begin https://web.inksight.site time=1793766489 cpu=160MHz can_yield=1 stack=1584
+    3.3s [MEM] before transport heap=40936 maxblock=32744 fragmentation=19%
+    3.3s [MEM] TLS allocated heap=31568 maxblock=26536 fragmentation=16%
+    9.4s [STATE] runtime=active online=1 request=6097 ms WiFi=3 sleep=0
+    9.4s [HTTP] Begin https://web.inksight.site time=1793766495 cpu=160MHz can_yield=1 stack=1584
+    9.4s [MEM] before transport heap=41024 maxblock=32744 fragmentation=20%
+    9.4s [MEM] TLS allocated heap=31656 maxblock=26536 fragmentation=16%
+    9.4s [MEM] before GET heap=31216 maxblock=26536 fragmentation=15%
+   24.8s [MEM] download complete, TLS still live heap=10200 maxblock=6384 fragmentation=30%
+   24.8s [IMAGE] Downloaded 30000 bytes (application/octet-stream)
+   24.8s [MEM] TLS released heap=41008 maxblock=32744 fragmentation=20%
+   24.8s [MEM] before display, no TLS heap=41336 maxblock=33512 fragmentation=19%
+   25.0s [EPD] Reset low BUSY=0
+   25.2s [EPD] Reset released BUSY=1
+   25.2s [EPD] power-on: elapsed=70 ms BUSY=1 assertion=YES
+   38.6s [EPD] full refresh: elapsed=13009 ms BUSY=1 assertion=YES
+   39.2s [EPD] power-off: elapsed=500 ms BUSY=1 assertion=NO
+   39.2s [EPD] File full refresh OK
+   39.2s [MEM] cycle complete heap=41336 maxblock=34160 fragmentation=17%
+   39.2s
+   39.2s InkSight 0.1.5-esp8266-wft-bwr
+   39.2s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+   39.2s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+   39.2s Server=https://web.inksight.site interval=10 min
+   39.2s [MEM] status heap=41336 maxblock=34160 fragmentation=17%
+   39.2s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+   39.2s [APP] uptime=59167 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+   39.2s [APP] phase=loop age=29 ms refresh_in=599 s connect_in=0 s
+   39.2s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+   39.2s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+   39.2s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+   39.2s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+   39.2s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+   39.2s [HTTP] Begin https://web.inksight.site time=1793766525 cpu=160MHz can_yield=1 stack=1280
+   39.2s [MEM] before transport heap=41072 maxblock=34160 fragmentation=16%
+   39.2s [MEM] TLS allocated heap=31704 maxblock=27952 fragmentation=12%
+   45.4s [STATE] runtime=active online=1 request=6175 ms WiFi=3 sleep=0
+   47.6s [STATE] runtime=active online=1 request=152 ms WiFi=3 sleep=0
+   50.0s [STATE] runtime=active online=1 request=376 ms WiFi=3 sleep=0
+   52.5s [STATE] runtime=active online=1 request=591 ms WiFi=3 sleep=0
+   54.7s [STATE] runtime=active online=1 request=104 ms WiFi=3 sleep=0
+   56.8s [STATE] runtime=active online=1 request=87 ms WiFi=3 sleep=0
+   58.9s [STATE] runtime=active online=1 request=101 ms WiFi=3 sleep=0
+   60.0s
+   60.0s InkSight 0.1.5-esp8266-wft-bwr
+   60.0s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+   60.0s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+   60.0s Server=https://web.inksight.site interval=10 min
+   60.0s [MEM] status heap=10272 maxblock=7800 fragmentation=22%
+   60.0s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+   60.0s [APP] uptime=79910 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+   60.0s [APP] phase=loop age=24 ms refresh_in=579 s connect_in=-20 s
+   60.0s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+   60.0s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+   60.0s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+   60.0s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+   60.0s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+   61.0s [STATE] runtime=active online=1 request=154 ms WiFi=3 sleep=0
+   63.2s [STATE] runtime=active online=1 request=135 ms WiFi=3 sleep=0
+   65.3s [STATE] runtime=active online=1 request=93 ms WiFi=3 sleep=0
+   67.4s [STATE] runtime=active online=1 request=138 ms WiFi=3 sleep=0
+   69.5s [STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0

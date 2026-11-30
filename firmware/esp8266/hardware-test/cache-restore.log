@@ -1,0 +1,7 @@
+[DIAG] Backend paused=1
+[EPD] Reset low BUSY=0
+[EPD] Reset released BUSY=1
+[EPD] power-on: elapsed=81 ms BUSY=1 assertion=YES
+[EPD] full refresh: elapsed=13017 ms BUSY=1 assertion=YES
+[EPD] power-off: elapsed=500 ms BUSY=1 assertion=NO
+[EPD] Cache display OK

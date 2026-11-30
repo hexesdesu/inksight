@@ -1,0 +1,35 @@
+
+InkSight 0.1.4-esp8266-wft-bwr
+MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+Server=https://web.inksight.site interval=10 min
+[MEM] status heap=11360 maxblock=7168 fragmentation=32%
+[WIFI] status=3 sleep=0 state poll interval=2000 ms
+[POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+
+Bench: f <image URL> followed by newline (pauses backend; d resumes)
+
+No MCU sleep, no audio, no OTA, no battery ADC in this build.
+
+[STATE] runtime=active online=1 request=130 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=75 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=78 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=158 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=210 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=201 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=295 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=77 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=131 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=70 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=72 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=71 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=69 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=371 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=147 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=511 ms WiFi=3 sleep=0
+[STATE] runtime=active online=1 request=169 ms WiFi=3 sleep=0

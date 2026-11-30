@@ -1,0 +1,73 @@
+    0.4s [STATE] runtime=active online=1 request=726 ms WiFi=3 sleep=0
+    0.4s
+    0.4s InkSight 0.1.5-esp8266-wft-bwr
+    0.4s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+    0.4s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+    0.4s Server=https://web.inksight.site interval=10 min
+    0.4s [MEM] status heap=10272 maxblock=7800 fragmentation=22%
+    0.4s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+    0.4s [APP] uptime=101420 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+    0.4s [APP] phase=loop age=24 ms refresh_in=557 s connect_in=-42 s
+    0.4s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+    0.4s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+    0.4s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+    0.4s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+    0.4s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+    2.7s [STATE] runtime=active online=1 request=136 ms WiFi=3 sleep=0
+    3.0s [FAULT] Wi-Fi radio off for 45 seconds; normal retry path remains active
+    3.0s [WIFI] Disconnected reason=8 status=7; saved networks retained
+    3.0s [WIFI] Retry 1 in 30 seconds; no automatic setup mode
+   33.1s [WIFI] Retry 2 in 30 seconds; no automatic setup mode
+   63.1s [FAULT] Wi-Fi outage ended; retrying saved networks
+   63.1s [WIFI] Connecting to <configured network>
+   66.9s [WIFI] IP=<lan-ip> MAC=<device-mac>
+   66.9s [HTTP] Begin https://web.inksight.site time=1793766633 cpu=160MHz can_yield=1 stack=1280
+   66.9s [MEM] before transport heap=41608 maxblock=41272 fragmentation=1%
+   66.9s [MEM] TLS allocated heap=32240 maxblock=30304 fragmentation=6%
+   74.0s [HTTP] Response=200
+   74.0s [RUNTIME] Report active OK
+   74.0s [HTTP] Begin https://web.inksight.site time=1793766640 cpu=160MHz can_yield=1 stack=1280
+   74.0s [MEM] before transport heap=41464 maxblock=38112 fragmentation=8%
+   74.0s [MEM] TLS allocated heap=32096 maxblock=31688 fragmentation=2%
+   80.2s [HTTP] Response=200
+   80.2s [HTTP] Begin https://web.inksight.site time=1793766647 cpu=160MHz can_yield=1 stack=1280
+   80.2s [MEM] before transport heap=40936 maxblock=23848 fragmentation=35%
+   80.2s [MEM] TLS allocated heap=31568 maxblock=23848 fragmentation=24%
+   86.3s [STATE] runtime=active online=1 request=6147 ms WiFi=3 sleep=0
+   86.3s [HTTP] Begin https://web.inksight.site time=1793766653 cpu=160MHz can_yield=1 stack=1280
+   86.3s [MEM] before transport heap=41024 maxblock=33872 fragmentation=17%
+   86.3s [MEM] TLS allocated heap=31656 maxblock=27664 fragmentation=13%
+   86.3s [MEM] before GET heap=31216 maxblock=27664 fragmentation=12%
+  100.6s [MEM] download complete, TLS still live heap=10200 maxblock=7512 fragmentation=25%
+  100.6s [IMAGE] Downloaded 30000 bytes (application/octet-stream)
+  100.6s [MEM] TLS released heap=41008 maxblock=33872 fragmentation=17%
+  100.6s [MEM] before display, no TLS heap=41008 maxblock=33872 fragmentation=17%
+  100.9s [EPD] Reset low BUSY=0
+  101.1s [EPD] Reset released BUSY=1
+  101.1s [EPD] power-on: elapsed=71 ms BUSY=1 assertion=YES
+  114.5s [EPD] full refresh: elapsed=12990 ms BUSY=1 assertion=YES
+  115.1s [EPD] power-off: elapsed=500 ms BUSY=1 assertion=NO
+  115.1s [EPD] File full refresh OK
+  115.1s [MEM] cycle complete heap=41336 maxblock=33872 fragmentation=18%
+  115.1s [HTTP] Begin https://web.inksight.site time=1793766682 cpu=160MHz can_yield=1 stack=1280
+  115.1s [MEM] before transport heap=41072 maxblock=33872 fragmentation=17%
+  115.1s [MEM] TLS allocated heap=31704 maxblock=27664 fragmentation=12%
+  121.2s [STATE] runtime=active online=1 request=6086 ms WiFi=3 sleep=0
+  121.2s
+  121.2s InkSight 0.1.5-esp8266-wft-bwr
+  121.2s MAC=<device-mac> IP=<lan-ip> Flash=4194304 (configured 4194304)
+  121.2s Pins SCK=14 MOSI=13 RST=2 DC=4 CS=15 BUSY=5
+  121.2s Server=https://web.inksight.site interval=10 min
+  121.2s [MEM] status heap=10272 maxblock=7512 fragmentation=24%
+  121.2s [WIFI] status=3 mode=1 sleep=0 state poll interval=2000 ms
+  121.2s [APP] uptime=222113 ms portal=0 paused=0 backend=1 failures=0 wifi_failures=0
+  121.2s [APP] phase=loop age=24 ms refresh_in=593 s connect_in=-6 s
+  121.2s [POWER] USB-only board; battery icon fixed at 100% (backend value 4.20V; no ADC)
+  121.2s Commands: t=test, r=refresh, n=next, c=cache, p=setup, i=info, d=pause/resume, s=GPIO SPI test, h=HSPI test
+  121.2s Bench: f <image URL> followed by newline (pauses backend; d resumes)
+  121.2s Recovery bench: z wifi-off / z stall followed by newline (automatic recovery)
+  121.2s No MCU sleep, no audio, no OTA, no battery ADC in this build.
+  123.3s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  125.4s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  127.5s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0
+  129.5s [STATE] runtime=active online=1 request=73 ms WiFi=3 sleep=0

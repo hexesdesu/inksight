@@ -1,0 +1,60 @@
+{
+  "version": "0.1.5-esp8266-wft-bwr",
+  "upstream_commit": "ea73138e8f69b8632d39295afeab32c3560d92c4",
+  "mcu": "ESP8266",
+  "flash_bytes": 4194304,
+  "screen": "WFT UC BWR 400x300",
+  "flash_address": "0x00000",
+  "flash_mode": "dio",
+  "flash_frequency": "40m",
+  "static_ram_bytes": 36276,
+  "linked_program_bytes": 539671,
+  "hardware_tested": true,
+  "hardware_validation": [
+    "ESP8266 test board flash verified",
+    "Wi-Fi provisioning",
+    "HSPI and GPIO SPI BUSY response",
+    "user-confirmed black/white/red pattern",
+    "verified HTTPS official BMP",
+    "LittleFS and row decode",
+    "raw and chunked physical frame",
+    "truncated/HTML/oversize rejection",
+    "user-confirmed official account binding and color content",
+    "reboot with saved Wi-Fi/config",
+    "official cache restored",
+    "0.1.2 ESP8266 test board flash verified; fixed-full heartbeat and render; official frame refreshed",
+    "0.1.4 runtime=active, WiFi connected sleep=0; HTTPS state connection reuse",
+    "0.1.5 ESP8266 test board flash hash verified; official full refresh",
+    "0.1.5 45-second radio outage; two failed connection cycles then automatic reconnect/download, portal=0",
+    "0.1.5 yielding application stall recovered by SYS timer at 180 seconds; RTC phase retained",
+    "0.1.5 automatic scheduled download after a complete 10-minute interval"
+  ],
+  "busy_active_low": true,
+  "red_active_high": false,
+  "files": {
+    "inksight-esp8266-wft-bwr-0.1.5.bin": {
+      "size": 543824,
+      "sha256": "624def11275675f1f1a16678192036becde80d1bf8989828c0d6cce1ef4ef5f5"
+    }
+  },
+  "image_crc32_eboot": "0xeae2b16e",
+  "battery_display": "fixed_full_usb_power",
+  "fixed_battery_voltage": 4.2,
+  "battery_display_validation": "fixed-full reporting verified; existing cloud image still contains cached battery level",
+  "local_battery_overlay": false,
+  "runtime_mode": "active",
+  "wifi_sleep": "none",
+  "state_poll_delay_ms": 2000,
+  "state_connection_reuse": true,
+  "application_stall_timeout_ms": 180000,
+  "state_http_timeout_ms": 10000,
+  "wifi_retry_ms": 30000,
+  "wifi_failure_auto_portal": false,
+  "integration_date": "2026-11-30",
+  "hardware_test_dates": [
+    "2026-11-03",
+    "2026-11-04"
+  ],
+  "source_directory": "firmware/esp8266",
+  "debug_symbols": "Build .pio/build/epd_42_wft0cz15_bwr_esp8266_4mb/firmware.elf locally."
+}
